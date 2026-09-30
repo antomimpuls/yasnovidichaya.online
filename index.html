@@ -8,7 +8,7 @@
 <meta content="Таро разбор по любви: {{NAME}} даёт прогноз, шаги и сопровождение без паники." name="description"/>
 <meta content="Таро консультация онлайн | Ответ сегодня" property="og:title"/>
 <meta content="{{NAME}} помогает в острой ситуации: диагностика, план действий и поддержка до результата." property="og:description"/>
-<meta content="https://raw.githubusercontent.com/antomimpuls/yasnovidichaya.online/main/Screenshot_25.png" property="og:image"/>
+<meta content="https://yasnovidichaya.online/photo-adc4bd27030542ad9d50e19e2782df54.jpg" property="og:image"/>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <script>
 const SITE_SETTINGS = {
@@ -24,7 +24,7 @@ const SITE_SETTINGS = {
   'telegramEnabled': 1,
   'telegramNickname': 'Lidya_00',
   'yandexMetrikaId': '112714180',
-  'psychicImageURL': 'https://raw.githubusercontent.com/antomimpuls/yasnovidichaya.online/main/Screenshot_25.png',
+  'psychicImageURL': 'https://yasnovidichaya.online/photo-adc4bd27030542ad9d50e19e2782df54.jpg',
   'workingHours': 'ежедневно 08:00-22:00',
   'responseTime': '5 минут',
   'metrikaMessengerVisible': false
@@ -553,6 +553,11 @@ p{color:var(--text-muted)}
 @keyframes tarotLevitate{0%,100%{transform:translateY(0) scale(1)}25%{transform:translateY(-6px) scale(1.01)}75%{transform:translateY(4px) scale(0.99)}}
 /* THEME_OVERRIDES_END oracle-site */
 </style>
+
+<style id="studio-photo-fit">
+.studio-photo-backdrop{position:absolute;inset:7px;border-radius:50%;overflow:hidden;z-index:1;background:center/cover no-repeat url("https://yasnovidichaya.online/photo-adc4bd27030542ad9d50e19e2782df54.jpg");filter:blur(8px);opacity:.85;pointer-events:none}
+.hero-img #psychicImage{box-sizing:border-box!important;object-fit:contain!important;object-position:center!important;padding:12%!important;background:transparent!important}
+</style>
 </head>
 <body>
 <div class="sticky-messengers" id="stickyMessengers">
@@ -579,7 +584,7 @@ p{color:var(--text-muted)}
 </div>
 <div>
 <div class="hero-img">
-<img alt="Гадалка" id="psychicImage" src="https://raw.githubusercontent.com/antomimpuls/gadalka-ministr.ru/main/VTF8Z36HIcK_RaUBi9dugVJHIYK-zeXdIOrO2G65QodR1e1A6X6ixziF7KGYuxG_nbLckbModsi0qo9DFraD1l8U.jpg"/>
+<span class="studio-photo-backdrop" aria-hidden="true"></span><img alt="Гадалка" id="psychicImage" src="https://yasnovidichaya.online/photo-adc4bd27030542ad9d50e19e2782df54.jpg"/>
 <div class="tarot-card">🂡</div>
 <div class="tarot-card">✦</div>
 <div class="tarot-card">🌙</div>
